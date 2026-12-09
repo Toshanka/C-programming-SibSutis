@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # C Programming
 
 Репозиторий с лабораторными работами по языку C 
@@ -69,3 +70,6 @@ gcc src/main.c src/menu.c src/log_reader.c src/log_filter.c src/log_analyzer.c s
 <!--                                               -->
 <!--                                               -->
 <!--                                               -->
+=======
+#C-programming
+>>>>>>> b255255f24bb0bdec1804e0ae64dc340b891fa71
